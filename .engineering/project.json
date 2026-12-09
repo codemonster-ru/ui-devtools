@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "projectName": "CodeMonster UI Devtools",
+  "profile": "ui",
+  "documents": ["CONTRIBUTING.md", "SECURITY.md", "docs/engineering.md"]
+}
